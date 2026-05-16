@@ -1,0 +1,13 @@
+# Agent worktrees — created/managed by roh/harness/orchestration/roh-agents.sh.
+# Each agent worktree is a checkout of an existing branch; never commit it.
+.worktrees/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+*.swp
